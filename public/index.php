@@ -8,7 +8,7 @@ $method = $_SERVER["REQUEST_METHOD"];
 $uri = strtok($_SERVER["REQUEST_URI"], "?");
 
 // SESUAIKAN DENGAN NAMA FOLDER ASLI (Final_project)
-$base = "/Final_project/public";
+$base = "/FinalProject/public";
 
 // NORMALISASI PATH
 $path = str_replace($base, "", $uri);
