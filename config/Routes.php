@@ -5,6 +5,10 @@ use App\Controllers\PairingController;
 use App\Controllers\TopupController;
 
 $routes = [
+
+    "GET /" => [AuthController::class, "showLogin"],
+
+
     "GET /auth/login"    => [AuthController::class, "showLogin"],
     "POST /auth/login"   => [AuthController::class, "login"],
     "GET /auth/register" => [AuthController::class, "showRegister"],
